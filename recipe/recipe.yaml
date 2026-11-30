@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: weaviate-client
-  version: "4.25.0"
+  version: "4.25.1"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 source:
   # 4.24.0 and 4.24.1 were published to PyPI as wheels only, so build from the GitHub tag
   url: https://github.com/weaviate/weaviate-python-client/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 61128f9d453ba17316e35b2c36297158c04780d7687f0e6dfd719413a60b6c3f
+  sha256: c0e0933558b58a5dffa84cc2a4572a962705f2e518f252e5ae25cbd5fc187923
 
 build:
   number: 0
